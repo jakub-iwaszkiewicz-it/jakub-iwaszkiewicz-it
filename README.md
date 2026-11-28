@@ -1,82 +1,62 @@
+<p align="center"><img src="assets/banner.svg" alt="Jakub Iwaszkiewicz | JAKEN | Technology. Systems. Intelligence." width="900"></p>
 
 # Jakub Iwaszkiewicz
 
-**Computer Science Student | IT Support & Troubleshooting | IT Infrastructure**
+**Computer Science student | IT Support & Troubleshooting | IT Infrastructure**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jakub-iwaszkiewicz-it)
-![Location](https://img.shields.io/badge/Location-Warsaw%2C%20Poland-374151?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Open%20to%20IT%20Opportunities-238636?style=flat-square)
+Warsaw, Poland · Open to internships and entry-level IT opportunities · [LinkedIn](https://www.linkedin.com/in/jakub-iwaszkiewicz-it)
 
-## About me
+## About
 
-Computer Science student at the Polish-Japanese Academy of Information Technology (PJATK) in Warsaw.
+I am a first-year Computer Science student at the Polish-Japanese Academy of Information Technology (PJATK). My focus is practical technical support, operating systems, hardware diagnostics and self-hosted infrastructure.
 
-I am developing practical skills in IT support, system administration, computer hardware, technical troubleshooting, and self-hosted infrastructure.
+JAKEN is my personal portfolio, bringing together home-lab experiments, documented troubleshooting cases, system administration scripts and AI-assisted application prototypes. I am developing my programming skills and learning to verify, explain and maintain technical solutions.
 
-Alongside my studies, I work on personal technology projects, explore AI-assisted development, and experiment with practical solutions to technical problems.
+## Featured infrastructure and support projects
+
+| Project | What to explore |
+| --- | --- |
+| [JAKEN NODE](https://github.com/jakub-iwaszkiewicz-it/jaken-node) | Debian home lab, Nginx, SSH, service auditing, network and security documentation |
+| [JAKEN OPTIMIZE](https://github.com/jakub-iwaszkiewicz-it/jaken-optimize) | Windows endpoint inventory, PowerShell audit scripts, optimization methodology |
+| [JAKEN DIAGNOSTICS](https://github.com/jakub-iwaszkiewicz-it/jaken-diagnostics) | Browser profile recovery, display troubleshooting, backup verification and incident runbooks |
+
+## Application portfolio
+
+[JAKEN STUDIO](https://github.com/jakub-iwaszkiewicz-it/jaken-studio) is the central catalog for my application experiments. The four source previews below have published code and documented, limited automated test results.
+
+| Application | Technical focus | Recorded checks |
+| --- | --- | --- |
+| [AI Deployment Assistant](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant) | React, Express, input validation, simulated handoff | [12 passed](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant/blob/6948d55c86db64f73a55e6174407df7a5c38ac71/docs/testing.md) |
+| [CS2 Player Integrity Hub](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub) | Next.js, data normalization, source provenance and aggregation | [15 passed](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub/blob/14ffa92c1c6562767b326ce849191e242e5b68ba/docs/VALIDATION.md) |
+| [Java Quest](https://github.com/jakub-iwaszkiewicz-it/java-quest) | TypeScript-based Java simulator, interactive learning, regression testing | [20 passed](https://github.com/jakub-iwaszkiewicz-it/java-quest/blob/1dfb58dfc7616161880e170bf217b5f0b49c3b90/docs/validation.md), including 8 JVM comparisons |
+| [Study Hub](https://github.com/jakub-iwaszkiewicz-it/study-hub) | Learning engine, original sample data, restricted ZIP import | [20 passed](https://github.com/jakub-iwaszkiewicz-it/study-hub/blob/36d08f3c90550235645744cb052719f62363a11e/docs/validation.md) |
+
+These are AI-assisted source previews, not production deployments. Full dependency installation, application builds, browser integration and live provider behavior remain unverified. Test evidence is scoped to the linked commits; 67 passing checks across four suites do not establish complete application correctness.
+
+## AI workflows and knowledge management
+
+[JAKEN CORE](https://github.com/jakub-iwaszkiewicz-it/jaken-core) documents human-controlled AI workflows, review procedures, reusable prompt templates and a synthetic Obsidian knowledge base. It is a documentation and learning project, not an autonomous AI service.
 
 ## Technical focus
 
-### Operating systems
-
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-
-### Infrastructure & technical support
-
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![SSH](https://img.shields.io/badge/SSH-333333?style=flat-square)
-![Computer Hardware](https://img.shields.io/badge/Computer%20Hardware-475569?style=flat-square)
-
-### AI & prototyping
-
-![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-
-## Personal projects
-
-| Project | Focus |
+| Area | Tools and topics |
 | --- | --- |
-| **JARVIS NODE** | Debian home server, Linux administration and self-hosted services |
-| **Windows System Optimization** | System configuration, performance evaluation and troubleshooting |
-| **Computer Hardware Diagnostics** | Component compatibility, benchmarking and system stability |
-| **AI-Assisted Web Development** | Website and application prototyping with AI assistance |
-| **J.A.R.V.I.S. Ecosystem** | Multi-model AI workflows and knowledge management |
+| Operating systems | Windows, Debian/Linux, macOS |
+| Technical support | Hardware troubleshooting, logs, backups, incident documentation |
+| Infrastructure | SSH, Nginx, service management, containerization concepts |
+| Scripting and development | PowerShell, Bash, Git, Java fundamentals |
+| AI-assisted prototypes | React, TypeScript, Next.js, Express, API integration concepts |
 
-Project documentation is currently being prepared for publication.
+## Education and current learning
 
-## Currently learning
+**Polish-Japanese Academy of Information Technology (PJATK)**  
+Computer Science, BEng programme · 2026-present
 
-- Java and programming fundamentals
-- Computer architecture
-- Git and version control
-- Linux system administration
-- IT infrastructure and networking fundamentals
-
-## Education
-
-**Polish-Japanese Academy of Information Technology (PJATK)**
-
-Bachelor of Engineering in Computer Science  
-2026 - 2030 (expected)
-
-## Career opportunities
-
-Currently open to:
-
-- IT Support Internships
-- Help Desk and Service Desk opportunities
-- Technical Support roles
-- IT Infrastructure Internships
-- Entry-level IT positions
-
-Based in Warsaw, Poland.
+Currently learning Java programming fundamentals, computer architecture, databases, Git and system administration. My application prototypes were built with substantial AI assistance; I do not claim independent professional full-stack development experience.
 
 ## Contact
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/jakub-iwaszkiewicz-it)
+Interested in IT Support, Help Desk, Service Desk, Technical Support and Infrastructure internships or junior opportunities in Warsaw.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/jakub-iwaszkiewicz-it) · [View repositories](https://github.com/jakub-iwaszkiewicz-it?tab=repositories)
+

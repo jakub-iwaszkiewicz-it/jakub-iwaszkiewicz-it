@@ -26,12 +26,12 @@ JAKEN is my personal portfolio, bringing together home-lab experiments, document
 
 | Application | Technical focus | Recorded checks |
 | --- | --- | --- |
-| [AI Deployment Assistant](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant) | React, Express, input validation, simulated handoff | [12 passed](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant/blob/6948d55c86db64f73a55e6174407df7a5c38ac71/docs/testing.md) |
-| [CS2 Player Integrity Hub](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub) | Next.js, data normalization, source provenance and aggregation | [15 passed](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub/blob/14ffa92c1c6562767b326ce849191e242e5b68ba/docs/VALIDATION.md) |
-| [Java Quest](https://github.com/jakub-iwaszkiewicz-it/java-quest) | TypeScript-based Java simulator, interactive learning, regression testing | [20 passed](https://github.com/jakub-iwaszkiewicz-it/java-quest/blob/1dfb58dfc7616161880e170bf217b5f0b49c3b90/docs/validation.md), including 8 JVM comparisons |
-| [Study Hub](https://github.com/jakub-iwaszkiewicz-it/study-hub) | Learning engine, original sample data, restricted ZIP import | [20 passed](https://github.com/jakub-iwaszkiewicz-it/study-hub/blob/36d08f3c90550235645744cb052719f62363a11e/docs/validation.md) |
+| [AI Deployment Assistant](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant) | React, Express, input validation, simulated handoff | [12 passed](https://github.com/jakub-iwaszkiewicz-it/ai-deployment-assistant/blob/37c3438a15099392ba0eff79482a1922551d46ff/docs/testing.md) |
+| [CS2 Player Integrity Hub](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub) | Next.js, data normalization, source provenance and aggregation | [15 passed](https://github.com/jakub-iwaszkiewicz-it/cs2-integrity-hub/blob/0f678d572f995dbc114f0383cae39bad10107ec4/docs/VALIDATION.md) |
+| [Java Quest](https://github.com/jakub-iwaszkiewicz-it/java-quest) | TypeScript-based Java simulator, interactive learning, regression testing | [20 passed](https://github.com/jakub-iwaszkiewicz-it/java-quest/blob/c137b3637c8a0c7e9b0d2d5dfff7cfeb67a8f9d9/docs/validation.md), including 8 JVM comparisons |
+| [Study Hub](https://github.com/jakub-iwaszkiewicz-it/study-hub) | Learning engine, original sample data, restricted ZIP import | [20 passed](https://github.com/jakub-iwaszkiewicz-it/study-hub/blob/ceabc470cf7af47a1fd63b240893fef0d6be840c/docs/validation.md) |
 
-These are AI-assisted source previews, not production deployments. Full dependency installation, application builds, browser integration and live provider behavior remain unverified. Test evidence is scoped to the linked commits; 67 passing checks across four suites do not establish complete application correctness.
+These are AI-assisted source previews, not production deployments. All four clean installations, full type checks and production builds passed on macOS (Node.js 24.21.0, npm 11.19.0); npm reported zero known vulnerabilities on 2026-11-28. Browser integration and live provider behavior remain unverified. Test evidence is scoped to the linked commits; 67 passing checks across four suites do not establish complete application correctness.
 
 ## AI workflows and knowledge management
 
